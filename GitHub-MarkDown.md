@@ -1,5 +1,9 @@
 # GitHub Markdown
 
+![GitHub followers](https://img.shields.io/github/followers/GIRISHUPPAL)
+
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/GIRISHUPPAL/MARKDOWN-TUTORIAL/total)
+
 ![Static Badge](https://img.shields.io/badge/any_text-you_like-blue)
 
 ![Static Badge](https://img.shields.io/badge/github-repo-blue?logo=github)
